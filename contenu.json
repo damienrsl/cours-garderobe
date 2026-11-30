@@ -54,11 +54,11 @@
     {
      "q": "Quelle fibre garde le moins d'humidité d'après la table ASTM ?",
      "options": [
-      "Le coton",
       "La laine",
-      "Le polyester"
+      "Le polyester",
+      "Le coton"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "ok": "Le polyester : 0,4 %, contre 8,5 % pour le coton et 13,6 % pour la laine.",
      "ko": "Non : c'est le polyester, avec 0,4 %. Le coton monte à 8,5 % et la laine à 13,6 %."
     },
@@ -133,11 +133,11 @@
     {
      "q": "Un T-shirt HEATTECH à manches longues pour homme coûte, chez Uniqlo France le 30/11/2026 :",
      "options": [
+      "49,90 €",
       "14,90 €",
-      "29,90 €",
-      "49,90 €"
+      "29,90 €"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "14,90 € sur l'API officielle d'Uniqlo France le 30/11/2026 ; 29,90 € pour la version Ultra Chaud.",
      "ko": "Non : 14,90 € pour le T-shirt HEATTECH de base. Les 29,90 € sont ceux de la version Ultra Chaud."
     },
@@ -222,11 +222,11 @@
     {
      "q": "À partir de quel diamètre la laine commence-t-elle à piquer, selon Woolmark ?",
      "options": [
-      "Autour de 15 microns",
       "Autour de 30 à 32 microns",
+      "Autour de 15 microns",
       "Autour de 60 microns"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Autour de 30 à 32 microns : au-delà, les fibres appuient sur la peau sans plier.",
      "ko": "Non : c'est autour de 30 à 32 microns. 15 microns, c'est le bas de la fourchette du mérinos."
     },
@@ -244,10 +244,10 @@
      "q": "À quel prix s'attendre pour un pull 100 % laine mérinos chez Uniqlo France (30/11/2026) ?",
      "options": [
       "19,90 €",
-      "39,90 €",
-      "89,90 €"
+      "89,90 €",
+      "39,90 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "39,90 € sur l'API officielle d'Uniqlo France le 30/11/2026.",
      "ko": "Non : 39,90 €. Le col zippé est à 49,90 € et le col roulé cachemire à 109,90 €."
     }
@@ -326,11 +326,11 @@
     {
      "q": "À quel prix s'attendre pour la veste polaire zippée d'Uniqlo France (30/11/2026) ?",
      "options": [
+      "74,90 €",
       "14,90 €",
-      "34,90 €",
-      "74,90 €"
+      "34,90 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "34,90 € (29,90 € en promotion) sur l'API d'Uniqlo France le 30/11/2026.",
      "ko": "Non : 34,90 € (29,90 € en promotion). À côté, la Better Sweater de Patagonia est à 130 €."
     }
@@ -398,11 +398,11 @@
     {
      "q": "Que mesure une colonne d'eau ?",
      "options": [
-      "La chaleur d'une veste",
       "La pression d'eau que le tissu supporte avant de fuir",
-      "Le poids du duvet"
+      "Le poids du duvet",
+      "La chaleur d'une veste"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Elle donne la pression d'eau supportée par le tissu avant la fuite, en millimètres, selon ISO 811.",
      "ko": "Non : une colonne d'eau mesure la pression d'eau que le tissu supporte avant de fuir. La chaleur ne se mesure pas ainsi."
     },
@@ -419,11 +419,11 @@
     {
      "q": "À quel prix s'attendre pour la veste NH500 Imper de Decathlon (30/11/2026) ?",
      "options": [
-      "34,99 €",
       "79,99 €",
-      "149,99 €"
+      "149,99 €",
+      "34,99 €"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "34,99 € TTC sur Decathlon Pro le 30/11/2026, avec 5 000 mm et 100 % des coutures principales étanchées.",
      "ko": "Non : 34,99 € TTC. La parka BLOCKTECH d'Uniqlo, plus chère, est à 79,90 €."
     }
@@ -491,11 +491,11 @@
     {
      "q": "À quel prix s'attendre pour le pantalon Smart Stretch en velours côtelé d'Uniqlo France (30/11/2026) ?",
      "options": [
+      "99,90 €",
       "29,90 €",
-      "49,90 €",
-      "99,90 €"
+      "49,90 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "49,90 € sur l'API d'Uniqlo France le 30/11/2026 ; le modèle Easy 7/8 est à 29,90 €.",
      "ko": "Non : 49,90 €. Seul le modèle Easy 7/8, coupe différente, descend à 29,90 €."
     },
@@ -583,22 +583,22 @@
     {
      "q": "La médiane des annonces Vinted pour une Timberland 6-Inch (30/11/2026) est d'environ :",
      "options": [
+      "230 €",
       "28 €",
-      "120 €",
-      "230 €"
+      "120 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "120 € sur 96 annonces, soit à peu près la moitié du neuf à 230 €.",
      "ko": "Non : 120 € en médiane. 28 €, c'est ce que tu as payé la tienne, et 230 € le neuf."
     },
     {
      "q": "Que signifie 1460 pour la Dr. Martens ?",
      "options": [
-      "Le nombre d'œillets",
       "La date de lancement, le 1er avril 1960",
-      "Le prix en 1960"
+      "Le prix en 1960",
+      "Le nombre d'œillets"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "1/4/60 : la boot a été lancée le 1er avril 1960.",
      "ko": "Non : 1460 vient de la date de lancement, le 1er avril 1960 (1/4/60)."
     }
@@ -656,11 +656,11 @@
     {
      "q": "Quelle part de la chaleur le corps perd-il par la tête, au maximum, selon les auteurs du BMJ ?",
      "options": [
-      "Environ 10 %",
       "Environ 40 %",
-      "Environ 80 %"
+      "Environ 80 %",
+      "Environ 10 %"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Environ 10 % en maillot de bain : la perte suit la surface de peau exposée.",
      "ko": "Non : environ 10 %. Les 40 à 45 % viennent d'une expérience où seule la tête était nue."
     },
@@ -739,21 +739,21 @@
     {
      "q": "Selon Decathlon, la MT100 tient -5 °C :",
      "options": [
-      "À l'arrêt",
-      "En activité"
+      "En activité",
+      "À l'arrêt"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "En activité : à l'arrêt, la marque annonce +5 °C, soit 10 °C d'écart.",
      "ko": "Non : -5 °C en activité. À l'arrêt, le confort annoncé monte à +5 °C."
     },
     {
      "q": "Depuis le 1er novembre 2026, au Japon, un touriste :",
      "options": [
-      "Achète toujours sans taxe au comptoir",
       "Paie la taxe puis est remboursé à la sortie après contrôle",
-      "Ne peut plus rien se faire rembourser"
+      "Ne peut plus rien se faire rembourser",
+      "Achète toujours sans taxe au comptoir"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "Il paie le prix taxe comprise, puis est remboursé après le contrôle des douanes à la sortie.",
      "ko": "Non : depuis le 1er novembre 2026, on paie la taxe puis on est remboursé à la sortie du pays après contrôle des douanes."
     },
@@ -821,11 +821,11 @@
     {
      "q": "Depuis le 1er janvier 2026, la France interdit les PFAS dans :",
      "options": [
-      "Les vêtements et chaussures (hors protection)",
+      "Aucun textile",
       "Les seuls bonnets",
-      "Aucun textile"
+      "Les vêtements et chaussures (hors protection)"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "ok": "Les vêtements et chaussures, sauf les vêtements de protection : c'est la loi du 27 février 2025.",
      "ko": "Non : depuis le 1er janvier 2026, les vêtements et chaussures sont visés, hors vêtements de protection."
     },
@@ -1015,11 +1015,11 @@
     {
      "q": "L'écart de prix entre Uniqlo France et Uniqlo Japon, pour la même ligne, est d'environ :",
      "options": [
-      "Quelques centimes",
       "1,75 à 2 fois",
-      "10 fois"
+      "10 fois",
+      "Quelques centimes"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "De 1,75 à 2 fois selon la pièce, au cours BCE du 27/11/2026.",
      "ko": "Non : l'écart va de 1,75 à 2 fois, par exemple 14,90 € contre 1 290 ¥ (7,38 €) pour le T-shirt HEATTECH."
     },
@@ -1092,11 +1092,11 @@
     {
      "q": "Sur Vinted, quelle photo demander en premier ?",
      "options": [
-      "Celle de l'étiquette",
       "Celle du portant du vendeur",
+      "Celle de l'étiquette",
       "Celle du colis"
      ],
-     "bonne": 0,
+     "bonne": 1,
      "ok": "L'étiquette : composition, entretien et marque, avant toute autre preuve.",
      "ko": "Non : demande d'abord l'étiquette. C'est elle qui donne la composition et l'entretien."
     },
@@ -1180,11 +1180,11 @@
     {
      "q": "Chez Uniqlo France le 30/11/2026, le pull 100 % mérinos pour homme coûte environ :",
      "options": [
-      "19,90 €",
       "39,90 €",
-      "89,90 €"
+      "89,90 €",
+      "19,90 €"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "ok": "39,90 € sur l'API officielle d'Uniqlo France le 30/11/2026 ; il est à 3 990 ¥ à Tokyo.",
      "ko": "Non : 39,90 €. Au Japon, la même ligne est affichée 3 990 ¥, soit environ 22,82 €."
     },
@@ -1192,10 +1192,10 @@
      "q": "La Timberland 6-Inch Premium marron coûte, sur timberland.com/fr-fr, environ :",
      "options": [
       "130 €",
-      "230 €",
-      "430 €"
+      "430 €",
+      "230 €"
      ],
-     "bonne": 1,
+     "bonne": 2,
      "ok": "230 € dans l'extrait de recherche de la page officielle française, relevé le 30/11/2026.",
      "ko": "Non : 230 € sur timberland.com/fr-fr. Sur Vinted, les annonces en demandent 120 € en médiane."
     },
@@ -1212,5 +1212,6 @@
     }
    ]
   }
- ]
+ ],
+ "_melange": true
 }
